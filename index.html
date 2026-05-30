@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>韩文倩 — 产品设计师</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;600;700&family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- 导航 -->
+<nav class="gnav" id="gnav">
+    <div class="gnav-inner">
+        <a href="index.html" class="gnav-logo">Q.</a>
+        <div class="gnav-links">
+            <a href="index.html" class="active">首页</a>
+            <a href="about.html">关于</a>
+            <a href="works.html">作品</a>
+            <a href="experience.html">经历</a>
+            <a href="contact.html">联系</a>
+        </div>
+        <button class="gnav-burger" id="burger" aria-label="菜单">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</nav>
+<div class="gnav-mobile" id="mobileMenu">
+    <a href="index.html">首页</a>
+    <a href="about.html">关于</a>
+    <a href="works.html">作品</a>
+    <a href="experience.html">经历</a>
+    <a href="contact.html">联系</a>
+</div>
+
+<!-- Hero -->
+<section class="hero" id="hero">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+    <div class="hero-content">
+        <div class="hero-text">
+            <div class="hero-badge">
+                <span class="hero-badge-dot"></span>
+                Available Now
+            </div>
+            <h1 class="hero-title">
+                <span class="hero-title-line">用产品思维</span>
+                <span class="hero-title-line">定义<span class="hero-accent">可能</span></span>
+            </h1>
+            <p class="hero-subtitle">双一流本硕 · 全链路产品经验<br>从用户洞察到产品落地，用数据驱动每一个决策</p>
+            <div class="hero-actions">
+                <a href="works.html" class="btn-fill">查看作品</a>
+                <a href="contact.html" class="btn-outline">取得联系</a>
+            </div>
+        </div>
+        <div class="hero-avatar">
+            <div class="avatar-wrap">
+                <img src="证件照.jpg" alt="韩文倩" class="avatar-img">
+                <div class="avatar-ring"></div>
+                <div class="avatar-glow"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 导航入口 -->
+<section class="nav-cards-section">
+    <div class="nav-cards">
+        <a href="about.html" class="nav-card">
+            <div class="nav-card-icon nav-card-icon--about">
+                <svg viewBox="0 0 32 32" fill="none" width="24" height="24">
+                    <circle cx="16" cy="12" r="5" stroke="currentColor" stroke-width="2"/>
+                    <path d="M6 28c0-5.523 4.477-10 10-10s10 4.477 10 10" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </div>
+            <h3 class="nav-card-title">关于我</h3>
+            <p class="nav-card-desc">教育背景 · 核心能力</p>
+            <span class="nav-card-arrow">了解更多 →</span>
+        </a>
+        <a href="works.html" class="nav-card">
+            <div class="nav-card-icon nav-card-icon--works">
+                <svg viewBox="0 0 32 32" fill="none" width="24" height="24">
+                    <rect x="4" y="6" width="24" height="20" rx="3" stroke="currentColor" stroke-width="2"/>
+                    <path d="M4 12h24M12 6v6M20 6v6" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </div>
+            <h3 class="nav-card-title">作品集</h3>
+            <p class="nav-card-desc">4个产品项目 · 全链路实践</p>
+            <span class="nav-card-arrow">浏览作品 →</span>
+        </a>
+        <a href="experience.html" class="nav-card">
+            <div class="nav-card-icon nav-card-icon--exp">
+                <svg viewBox="0 0 32 32" fill="none" width="24" height="24">
+                    <path d="M16 4v24M8 10l8-6 8 6M8 22l8 6 8-6" stroke="currentColor" stroke-width="2"/>
+                    <circle cx="16" cy="16" r="3" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </div>
+            <h3 class="nav-card-title">实践经历</h3>
+            <p class="nav-card-desc">实习 · 社团 · 数据成果</p>
+            <span class="nav-card-arrow">查看详情 →</span>
+        </a>
+        <a href="contact.html" class="nav-card">
+            <div class="nav-card-icon nav-card-icon--contact">
+                <svg viewBox="0 0 32 32" fill="none" width="24" height="24">
+                    <rect x="4" y="8" width="24" height="16" rx="3" stroke="currentColor" stroke-width="2"/>
+                    <path d="M4 11l12 7 12-7" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </div>
+            <h3 class="nav-card-title">取得联系</h3>
+            <p class="nav-card-desc">电话 · 邮箱 · 求职意向</p>
+            <span class="nav-card-arrow">立即联系 →</span>
+        </a>
+    </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <p>© 2026 韩文倩 · 用产品思维定义可能</p>
+    </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
